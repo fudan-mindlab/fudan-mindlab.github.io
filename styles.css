@@ -64,6 +64,19 @@ h1 em { color: var(--green); }
 .outline { border-color: var(--outline); }
 .outline:hover { background: var(--tint); }
 .hero-figure { min-width: 0; overflow: hidden; border: 1px solid var(--rule); border-radius: .55rem; background: var(--art-bg); }
+.platform-figure picture { display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+.platform-labels { display: none; }
+.platform-figure .platform-labels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .25rem;
+  margin: 0;
+  padding: .65rem .45rem .9rem;
+  list-style: none;
+  font: 650 .925rem/1.3 var(--sans);
+  text-align: center;
+  text-wrap: balance;
+}
 .hero-figure figcaption { padding: .65rem 1rem; border-top: 1px solid var(--rule); background: var(--art-caption); color: var(--muted); font-size: .83rem; }
 
 .section { padding-block: clamp(3rem, 5.8vw, 5rem); }

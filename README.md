@@ -16,7 +16,7 @@ For GitHub Pages, use the `starzzys/starzzys.github.io` repository and publish f
 | [integration-sketch.webp](integration-sketch.webp) | Matching concept sketch on dark drawing paper, used in Dark mode. |
 | [chip.webp](chip.webp) | Original homepage illustration of a silicon die and copper interconnects. |
 
-To change the homepage artwork, edit the `hero-figure` in `index.html`. Update the `img` element’s `src` for Light mode and the `source` element’s `srcset` for Dark mode. Point both to `chip.webp` to restore the original in both modes. Update the `alt` text and caption to match. The `og:image` and `og:image:alt` metadata control the image shown when sharing the homepage. All three images are 1440 × 960 pixels.
+To change the homepage artwork, edit the `hero-figure` in `index.html`. Update the `img` element’s `src` for Light mode and the `source` element’s `srcset` for Dark mode. The `platform-figure` class crops the lettering in the supplied sketches so both themes can use the same editable `platform-labels` list. To restore the original, point both image paths to `chip.webp` and remove the `platform-figure` class. Update the `alt` text and caption to match. The `og:image` and `og:image:alt` metadata control the image shown when sharing the homepage. All three images are 1440 × 960 pixels.
 
 ## Credits
 
