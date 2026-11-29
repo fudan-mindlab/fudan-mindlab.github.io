@@ -6,7 +6,7 @@ English-language academic website for the Micro-nanoelectronics & INtegrated Dev
 
 Edit the text and links in `index.html` and the design in `styles.css`. To add a paper, duplicate an entry in the publications list and update the year, title, venue, and publisher link. Open `index.html` in a browser to preview.
 
-For GitHub Pages, use the `starzzys/starzzys.github.io` repository and publish from `main` and `/ (root)` in Settings → Pages. The site is static and needs no build command. The site URL is [starzzys.github.io](https://starzzys.github.io/).
+For GitHub Pages, use the `fudan-mindlab/fudan-mindlab.github.io` repository and publish from `main` and `/ (root)` in Settings → Pages. The site is static and needs no build command. The site URL is [fudan-mindlab.github.io](https://fudan-mindlab.github.io/).
 
 ## Homepage image library
 
