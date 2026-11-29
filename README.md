@@ -1,6 +1,6 @@
 # MIND Lab and Zhongyunshen Zhu
 
-English-language academic website for MIND Lab at Fudan University.
+English-language academic website for MIND Lab (Micro-nanoelectronics & INtegrated Devices) at Fudan University.
 
 ## Update the site
 
@@ -8,9 +8,19 @@ Edit the text and links in `index.html` and the design in `styles.css`. To add a
 
 For GitHub Pages, use the `starzzys/starzzys.github.io` repository and publish from `main` and `/ (root)` in Settings → Pages. The site is static and needs no build command. The site URL is [starzzys.github.io](https://starzzys.github.io/).
 
+## Homepage image library
+
+| Image | Description |
+| --- | --- |
+| [integration-sketch-light.webp](integration-sketch-light.webp) | Current homepage concept sketch on pale drafting paper, used in Light mode. |
+| [integration-sketch.webp](integration-sketch.webp) | Matching concept sketch on dark drawing paper, used in Dark mode. |
+| [chip.webp](chip.webp) | Original homepage illustration of a silicon die and copper interconnects. |
+
+To change the homepage artwork, edit the `hero-figure` in `index.html`. Update the `img` element’s `src` for Light mode and the `source` element’s `srcset` for Dark mode. Point both to `chip.webp` to restore the original in both modes. Update the `alt` text and caption to match. The `og:image` and `og:image:alt` metadata control the image shown when sharing the homepage. All three images are 1440 × 960 pixels.
+
 ## Credits
 
-- Biography, affiliation, research topics, and contact details are based on [the public Fudan faculty profile](https://fics.fudan.edu.cn/ff/51/c22620a786257/page.htm).
+- The biography, affiliation, and contact details are based on [the public Fudan faculty profile](https://fics.fudan.edu.cn/ff/51/c22620a786257/page.htm). The lab name and current research focus were supplied by Zhongyunshen Zhu.
 - The portrait comes from [the Palacios Group’s public members page](https://www.tpalacios.mit.edu/groupmembers).
-- The chip illustration was generated with OpenAI’s image generation tool. The brief called for a photorealistic three-quarter macro view of an unbranded silicon die, dark navy substrate, and copper interconnects with teal and warm copper lighting.
+- The homepage illustrations were generated with OpenAI’s image generation tool. The concept brief called for an oxide thin-film circuit layer drawn in graphite, gouache, and teal and copper ink, with abstract substrates labeled Photonic Platform, Flexible Platform, and Electronic Platform. The light artwork adapts the dark composition to ivory drafting paper.
 - Publication entries link to the corresponding publisher records.
