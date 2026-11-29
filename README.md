@@ -1,6 +1,6 @@
 # MIND Lab and Zhongyunshen Zhu
 
-English-language academic website for MIND Lab (Micro-nanoelectronics & INtegrated Devices) at Fudan University.
+English-language academic website for the Micro-nanoelectronics & INtegrated Devices (MIND) Lab at Fudan University. The lab develops BEOL devices and circuits for monolithic integration.
 
 ## Update the site
 
@@ -22,5 +22,5 @@ To change the homepage artwork, edit the `hero-figure` in `index.html`. Update t
 
 - The biography, affiliation, and contact details are based on [the public Fudan faculty profile](https://fics.fudan.edu.cn/ff/51/c22620a786257/page.htm). The lab name and current research focus were supplied by Zhongyunshen Zhu.
 - The portrait comes from [the Palacios Group’s public members page](https://www.tpalacios.mit.edu/groupmembers).
-- The homepage illustrations were generated with OpenAI’s image generation tool. The concept brief called for an oxide thin-film circuit layer drawn in graphite, gouache, and teal and copper ink, with abstract substrates labeled Photonic Platform, Flexible Platform, and Electronic Platform. The light artwork adapts the dark composition to ivory drafting paper.
+- The homepage illustrations were generated with OpenAI’s image generation tool. They show a thin-film circuit layer in graphite, gouache, and teal and copper ink above abstract photonic, flexible, and electronic platforms. The light artwork adapts the dark composition to ivory drafting paper.
 - Publication entries link to the corresponding publisher records.

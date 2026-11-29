@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MIND Lab at Fudan University develops oxide-semiconductor FETs and BEOL circuits for monolithic integration on flexible substrates, photonic chips, and silicon CMOS.">
+  <meta name="description" content="MIND Lab at Fudan University develops BEOL devices and circuits for monolithic integration on flexible substrates, photonic chips, and silicon CMOS.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f7f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121c20" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="MIND Lab | Zhongyunshen Zhu at Fudan University">
-  <meta property="og:description" content="Oxide-semiconductor FETs and BEOL circuits for monolithic integration on flexible substrates, photonic chips, and silicon CMOS.">
+  <meta property="og:description" content="BEOL devices and circuits for monolithic integration on flexible substrates, photonic chips, and silicon CMOS.">
   <meta property="og:image" content="https://starzzys.github.io/integration-sketch.webp">
-  <meta property="og:image:alt" content="Concept sketch of an oxide circuit layer above photonic, flexible, and CMOS substrates">
+  <meta property="og:image:alt" content="Concept sketch of a circuit layer above photonic, flexible, and electronic platforms">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://starzzys.github.io/">
   <title>MIND Lab | Zhongyunshen Zhu at Fudan University</title>
@@ -52,15 +52,19 @@
       });
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=platform-labels">
+  <link rel="stylesheet" href="styles.css?v=beol">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#top" aria-label="MIND Lab home">
-        <span class="mark" aria-hidden="true"><i></i></span><span>MIND Lab</span>
+      <a class="wordmark header-wordmark" href="#top" aria-label="Micro-nanoelectronics &amp; INtegrated Devices (MIND) Lab home">
+        <span class="mark" aria-hidden="true"><i></i></span>
+        <span class="wordmark-name" aria-hidden="true">
+          <span class="wordmark-full">Micro-nanoelectronics &amp; INtegrated Devices (MIND) Lab</span>
+          <span class="wordmark-short">MIND Lab</span>
+        </span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#research">Research</a>
@@ -75,9 +79,9 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow lab-name"><span class="accent-line" aria-hidden="true"></span> Micro-nanoelectronics &amp; INtegrated Devices</p>
-        <h1 id="hero-title">Oxide electronics for <em>monolithic integration.</em></h1>
-        <p class="hero-intro">At Fudan University, Zhongyunshen Zhu and MIND Lab develop oxide-semiconductor field-effect transistors (FETs) and circuits for back-end-of-line (BEOL) integration.</p>
+        <p class="eyebrow lab-name"><span class="accent-line" aria-hidden="true"></span><span>Micro-nanoelectronics &amp; INtegrated Devices (MIND)&nbsp;Lab</span></p>
+        <h1 id="hero-title">BEOL electronics for <em>monolithic integration.</em></h1>
+        <p class="hero-intro">At Fudan University, Zhongyunshen Zhu and MIND Lab develop back-end-of-line (BEOL) devices and circuits for direct integration on flexible substrates, photonic chips, and silicon CMOS.</p>
         <div class="actions">
           <a class="button primary" href="#research">Explore research</a>
           <a class="button outline" href="#people">Meet Dr. Zhu</a>
@@ -86,7 +90,7 @@
       <figure class="hero-figure platform-figure">
         <picture>
           <source id="dark-artwork" media="(prefers-color-scheme: dark)" srcset="integration-sketch.webp">
-          <img src="integration-sketch-light.webp" width="1440" height="960" alt="Teal and copper sketch of an oxide thin-film circuit layer above a curved optical path, a flexible sheet, and an electronic circuit grid" fetchpriority="high">
+          <img src="integration-sketch-light.webp" width="1440" height="960" alt="Teal and copper sketch of a thin-film circuit layer above a curved optical path, a flexible sheet, and an electronic circuit grid" fetchpriority="high">
         </picture>
         <ul class="platform-labels" role="list">
           <li>Photonic Platform</li>
@@ -100,18 +104,18 @@
     <section class="research section" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <span class="eyebrow">Research</span>
-        <h2 id="research-title">Oxide FETs and BEOL circuits</h2>
-        <p class="section-intro">We study how oxide-semiconductor transistors can be fabricated directly on different platforms and connected into circuits within each platform’s process constraints.</p>
+        <h2 id="research-title">BEOL devices and circuits</h2>
+        <p class="section-intro">We study how material choice, device design, and circuit design can work together within the fabrication limits of each platform.</p>
         <div class="research-grid">
           <article class="topic">
             <span class="topic-art layers" aria-hidden="true"><i></i><i></i><i></i></span>
-            <h3>Oxide-semiconductor FETs</h3>
-            <p>We design, fabricate, and characterize oxide-semiconductor thin-film transistors, with an emphasis on low-temperature processing.</p>
+            <h3>BEOL devices and materials</h3>
+            <p>We design and characterize devices for low-temperature BEOL processing, with oxides and nitrides among the semiconductor material systems we consider.</p>
           </article>
           <article class="topic">
             <span class="topic-art memory" aria-hidden="true"></span>
             <h3>BEOL circuit integration</h3>
-            <p>We develop circuits around oxide-semiconductor FETs and study how device characteristics and fabrication limits shape circuit performance.</p>
+            <p>We build circuits with BEOL devices and study how transistor characteristics and fabrication limits affect circuit performance.</p>
           </article>
           <article class="topic">
             <span class="topic-art interconnect" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -205,6 +209,7 @@
         <a href="https://github.com/starzzys">GitHub</a>
       </div>
     </div>
+    <p class="wrap footer-copyright">© 2026 MIND Lab. All rights reserved.</p>
   </footer>
 </body>
 </html>
