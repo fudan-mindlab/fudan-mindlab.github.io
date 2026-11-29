@@ -21,6 +21,5 @@ To change the homepage artwork, edit the `hero-figure` in `index.html`. Update t
 ## Credits
 
 - The biography, affiliation, and contact details are based on [the public Fudan faculty profile](https://fics.fudan.edu.cn/ff/51/c22620a786257/page.htm). The lab name and current research focus were supplied by Zhongyunshen Zhu.
-- The portrait comes from [the Palacios Group’s public members page](https://www.tpalacios.mit.edu/groupmembers).
 - The homepage illustrations were generated with OpenAI’s image generation tool. They show a thin-film circuit layer in graphite, gouache, and teal and copper ink above abstract photonic, flexible, and electronic platforms. The light artwork adapts the dark composition to ivory drafting paper.
 - Publication entries link to the corresponding publisher records.
