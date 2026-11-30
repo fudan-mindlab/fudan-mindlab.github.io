@@ -128,8 +128,14 @@ h2 { margin-block: .46rem .75rem; font-size: clamp(2.65rem, 4.7vw, 4.45rem); lin
 .profile { display: grid; grid-template-columns: minmax(12rem, 19rem) minmax(0, 43rem); gap: clamp(2rem, 5.5vw, 5rem); align-items: center; }
 .portrait { overflow: hidden; max-width: 19rem; border: 1px solid var(--rule); border-radius: .45rem; background: var(--card); }
 .portrait img { aspect-ratio: 1.05; object-fit: cover; object-position: center 33%; }
+.profile-name-zh { display: block; margin-top: .15em; font-size: .74em; letter-spacing: normal; }
 .profile .position { margin-block: 0 1rem; color: var(--ink); font-weight: 700; }
 .profile-links { margin-top: 1.2rem; }
+.lab-members { margin-top: clamp(2rem, 4.5vw, 3.75rem); padding-top: clamp(1.5rem, 3vw, 2.6rem); border-top: 1px solid var(--rule); }
+.lab-members h2 { margin: 0 0 1.4rem; font-size: clamp(2rem, 3.6vw, 3rem); }
+.member-profile { grid-template-columns: minmax(10rem, 13rem) minmax(0, 43rem); }
+.member-profile h3 { margin-bottom: .25rem; font-size: 1.4rem; line-height: 1.25; }
+.member-profile .profile-links { overflow-wrap: anywhere; }
 
 .join-wrap { padding-block: clamp(2.7rem, 5.4vw, 4.4rem); }
 .join { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; padding: clamp(1.5rem, 4vw, 3.5rem); border-radius: .5rem; background: var(--join-bg); }
@@ -164,6 +170,7 @@ h2 { margin-block: .46rem .75rem; font-size: clamp(2.65rem, 4.7vw, 4.45rem); lin
   .topic h3 br { display: none; }
   .profile { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .portrait { max-width: min(100%, 16rem); }
+  .member-profile .portrait { max-width: min(100%, 13rem); }
   .join, .footer-inner { flex-direction: column; align-items: flex-start; }
   .footer-links { justify-content: flex-start; }
   .paper-list li { grid-template-columns: 3rem minmax(0, 1fr); gap: .55rem; }
