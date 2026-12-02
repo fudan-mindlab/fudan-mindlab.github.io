@@ -10,7 +10,7 @@ For GitHub Pages, use the `fudan-mindlab/fudan-mindlab.github.io` repository and
 
 ## Lab member profile template
 
-Add a profile inside the `lab-members` section of `index.html`. Copy the block below, give the heading a unique ID, and use the same ID in `aria-labelledby`. Replace the portrait, its dimensions and alt text, and the contact email. Keep the research topic in bold and use years for the education dates.
+Add a profile inside the `lab-members` section of `index.html`. Copy the block below, give the heading a unique ID, and use the same ID in `aria-labelledby`. Replace the portrait, its dimensions and alt text, and the email address in the link target. Keep the visible link text as **Email me**. Keep the research topic in bold and use years for the education dates.
 
 ```html
 <article class="profile member-profile" aria-labelledby="given-family">
@@ -22,7 +22,7 @@ Add a profile inside the `lab-members` section of `index.html`. Copy the block b
     <p>Research topic: <strong>Research topic</strong></p>
     <p>Degree University · <time datetime="2021">2021</time>–<time datetime="2025">2025</time></p>
     <div class="profile-links">
-      <a class="text-link" href="mailto:member@example.com">member@example.com</a>
+      <a class="text-link" href="mailto:member@example.com">Email me</a>
     </div>
   </div>
 </article>
