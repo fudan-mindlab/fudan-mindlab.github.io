@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://fudan-mindlab.github.io/sitemap.xml
